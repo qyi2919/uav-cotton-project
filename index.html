@@ -47,14 +47,14 @@ figcaption b{color:var(--ink)}
 #f1[data-m=a] g[data-mode=a],#f1[data-m=b] g[data-mode=b],#f1[data-m=c] g[data-mode=c]{display:inline}
 #f1[data-m=a] p[data-mode=a],#f1[data-m=b] p[data-mode=b],#f1[data-m=c] p[data-mode=c]{display:block}
 svg text{fill:var(--ink);font-family:var(--sans);font-size:17px}
-svg .t-mute{fill:var(--mute)}svg .b{font-weight:700}svg .t-blue{fill:var(--blue)}svg .t-red{fill:var(--red)}
+svg .t-mute{fill:var(--mute)}svg .b{font-weight:700}svg .t-blue{fill:var(--blue)}svg .t-green{fill:var(--plant2)}svg .t-red{fill:var(--red)}
 .outline{fill:none;stroke:var(--line);stroke-width:1.2}.pl{fill:var(--plant);stroke:var(--plant2);stroke-width:.8}.pl.thin{opacity:.45}
 .pc{fill:var(--ink)}.pr{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
 .bx{fill:none;stroke:var(--red);stroke-width:2;stroke-dasharray:7 5}.bx.th{stroke-width:1.3;stroke-dasharray:5 4}
 .nb{fill:none;stroke:var(--blue);stroke-width:2.4}
 .dim{stroke:var(--ink);stroke-width:1.3;fill:none}.ld{stroke:var(--mute);stroke-width:1.1;stroke-dasharray:3 3}
 .gnd{stroke:var(--ink);stroke-width:1.6}.dome{fill:var(--plant)}
-.boxb{stroke:var(--blue);stroke-width:6;stroke-linecap:round}
+.boxb{stroke:var(--blue);stroke-width:6;stroke-linecap:round}.boxg{stroke:var(--plant2);stroke-width:6;stroke-linecap:round}
 .camg rect{fill:var(--ink)}.camg circle{fill:var(--bg);stroke:var(--ink);stroke-width:2}
 .ray0{stroke:var(--mute);stroke-width:1.5}
 .plane{fill:none;stroke:var(--ink);stroke-width:1.2}.hib{stroke:var(--blue);stroke-width:6}
@@ -159,7 +159,7 @@ dl.def dd{margin:2px 0 0}
 <p>The boxes are ground coordinates; a photo only has pixels. To crop a plant, we first compute which part of a given photo its box falls on.</p>
 </div>
 <figure>
-<div class="fig"><svg viewBox="0 0 720 330" role="img" aria-label="Projection: lines from the edges of a ground box to the camera cross the image where the box appears in the photo" xmlns="http://www.w3.org/2000/svg"><line class="gnd" x1="30" y1="280" x2="690" y2="280"/><path class="dome" d="M300,280 C305,226 415,226 420,280 Z"/><line class="ray0" x1="270" y1="280" x2="360" y2="58"/><line class="ray0" x1="450" y1="280" x2="360" y2="58"/><rect class="plane" x="296" y="93" width="128" height="10"/><line class="hib" x1="343.8" y1="98" x2="376.2" y2="98"/><line class="boxb" x1="270" y1="280" x2="450" y2="280"/><g class="camg"><rect x="334" y="24" width="52" height="28" rx="6"/><circle cx="360" cy="58" r="8"/></g><text x="288" y="103" text-anchor="end">image</text><line class="ld" x1="378.2" y1="98" x2="432" y2="128"/><text x="436" y="134" text-anchor="start" class="t-blue">box in the image</text><text x="398" y="34" text-anchor="start">camera position, direction, lens:</text><text x="398" y="56" text-anchor="start">solved by Pix4D for every photo</text><text x="298" y="196" text-anchor="end">line to the camera</text><text x="360" y="318" text-anchor="middle" class="t-blue">box on the ground (only ground coordinates known)</text></svg></div>
+<div class="fig"><svg viewBox="0 0 720 330" role="img" aria-label="Projection: lines from the edges of a ground box to the camera cross the image where the box appears in the photo" xmlns="http://www.w3.org/2000/svg"><line class="gnd" x1="30" y1="280" x2="690" y2="280"/><path class="dome" d="M300,280 C305,226 415,226 420,280 Z"/><line class="ray0" x1="270" y1="280" x2="360" y2="58"/><line class="ray0" x1="450" y1="280" x2="360" y2="58"/><rect class="plane" x="296" y="93" width="128" height="10"/><line class="hib" x1="343.8" y1="98" x2="376.2" y2="98"/><line class="boxg" x1="270" y1="280" x2="450" y2="280"/><g class="camg"><rect x="334" y="24" width="52" height="28" rx="6"/><circle cx="360" cy="58" r="8"/></g><text x="288" y="103" text-anchor="end">image</text><line class="ld" x1="378.2" y1="98" x2="432" y2="128"/><text x="436" y="134" text-anchor="start" class="t-blue">box in the image</text><text x="398" y="34" text-anchor="start">camera position, direction, lens:</text><text x="398" y="56" text-anchor="start">solved by Pix4D for every photo</text><text x="298" y="196" text-anchor="end">line to the camera</text><text x="360" y="318" text-anchor="middle" class="t-green">box on the ground (only ground coordinates known)</text></svg></div>
 <figcaption><b>Figure 1. Projection.</b> Draw a straight line from a point on the ground to the camera; where it crosses the image is that point's pixel. This needs the camera's position, orientation and lens parameters, which Pix4D has solved for every photo.</figcaption>
 </figure>
 <div class="text">
