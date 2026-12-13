@@ -35,9 +35,6 @@ header.site{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1
 .bar nav a{text-decoration:none;color:var(--mute);padding:12px 0;flex:none}
 .bar nav a:hover{color:var(--blue);text-decoration:underline}
 .kicker{font-size:15px;color:var(--mute);margin:0 0 14px}
-.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px 32px;margin:26px 0 6px}
-.three p{margin:0;font-size:16px;line-height:1.6}
-.three b{display:block;font-size:17px;margin-bottom:4px;color:var(--blue)}
 figure{margin:28px 0 8px}
 .fig svg{display:block;width:100%;height:auto;min-width:620px}
 figcaption{font-size:15px;line-height:1.6;color:var(--mute);margin-top:10px;max-width:760px}
@@ -84,11 +81,6 @@ svg .t-mute{fill:var(--mute)}svg .b{font-weight:700}svg .t-blue{fill:var(--blue)
 <section class="band" style="border-top:0">
 <div class="wrap">
 <h1>The checks before cropping are done. Next: redraw the plant boxes on the seedling images.</h1>
-<div class="three">
-<p><b>Goal</b>Measure every cotton plant in the field on 22 flight dates, canopy area and open flowers, from UAV photos. Deliver a per-plant table and two heatmaps to the lab; write up the methods as a paper.</p>
-<p><b>Done so far</b>Before cropping per-plant images, we checked the camera records, the ground-to-photo projection, and whether the original plot grid lines up with the plants. The projection is accurate to about 1 cm. The grid is off by 5–9 cm across the rows in July, and it covers only every other plant.</p>
-<p><b>Next</b>Once the lab confirms whether the plants between grid cells count, redraw the boxes on the July 14 images, carry them to the other 21 dates, then crop, annotate, train and count flowers.</p>
-</div>
 <figure id="f1" data-m="a">
 <div class="seg" role="group" aria-label="How the boxes are drawn">
 <button type="button" id="m-a" data-m="a" aria-pressed="true">Now: original grid</button>
